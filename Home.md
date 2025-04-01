@@ -4,6 +4,4 @@ Using the app, I can scan the NFC tag attached to the storage location. By click
 
 There is a known issue that sometimes occurs when creating a new storage location or box: the app may fail to record the NFC tag serial number or scan the barcode. If this happens, you should close the app completely and then try again.    
 
-[Housekeeper Bee Mobile App Demo](https://www.youtube.com/watch?v=nN9iC1CJG3g)
-
-
+<a href="https://www.youtube.com/watch?v=nN9iC1CJG3g" target="_blank">Housekeeper Bee Mobile App Demo</a>
