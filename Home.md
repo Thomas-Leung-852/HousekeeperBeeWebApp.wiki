@@ -2,7 +2,8 @@ We use NFC tags to manage storage locations, such as metal storage shelves, rack
 
 Using the app, I can scan the NFC tag attached to the storage location. By clicking the 'Search by Location' button, all the storage box records with images are displayed. Clicking the file icon for any storage box record reveals the details of that selected box.
 
-There is a known issue that sometimes occurs when creating a new storage location or box: the app may fail to record the NFC tag serial number or scan the barcode. If this happens, you should close the app completely and then try again.
+There is a known issue that sometimes occurs when creating a new storage location or box: the app may fail to record the NFC tag serial number or scan the barcode. If this happens, you should close the app completely and then try again.    
 
+[Housekeeper Bee Mobile App Demo](https://www.youtube.com/watch?v=nN9iC1CJG3g)
 
 
