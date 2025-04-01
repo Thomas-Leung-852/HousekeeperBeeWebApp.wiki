@@ -7,7 +7,6 @@ Using the app, I can scan the NFC tag attached to the storage location. By click
 <img src="https://m.media-amazon.com/images/I/61Ei4mui0JL.jpg" alt="source www.aliexpress.com" height="300" >
 <img src="https://cdn.actionwp.com/wp-content/uploads/2022/09/rivet-system-archive-shelving-unit.webp" alt="source www.aliexpress.com" height="300" >
 <img src="https://www.pinnacle.net.au/wp-content/uploads/2023/07/metal-shelving.jpg" alt="source www.aliexpress.com" height="300" >
-<img src="https://m.media-amazon.com/images/I/51Vv36dbeZL._AC_US100_.jpg" alt="source www.aliexpress.com" height="300" >
 
 > [!IMPORTANT]
 >There is a known issue that sometimes occurs when creating a new storage location or box: the app may fail to record the NFC tag serial number or scan the barcode. If this happens, you should close the app completely and then try again.
