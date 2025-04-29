@@ -9,3 +9,6 @@
 | :-------- | :------- |
 |[QL-800](https://www.brother.com.sg/en/labellers/all-labellers/ql-800)|<img src="https://www.brother.com.sg/-/media/ap2/singapore/products/ql-800/ql_800.png?rev=65890622d18e43d197e51d1b5dbac73c" width="300">|
 
+# Software
+[P-touch editor](https://www.youtube.com/watch?v=sV7GOhm4Ftc)   
+
