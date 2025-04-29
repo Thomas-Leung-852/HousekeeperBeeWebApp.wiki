@@ -1,8 +1,8 @@
 # 1. Printer
-## Brother PT-P300BTLT
+## Brother PT-P710BT
 |Model||
 | :-------- | :------- |
-| [Peach Touch Cube](https://www.amazon.sg/Brother-PT-P300BTLT-Smartphones-0-14-0-5-Included/dp/B0DHWX7B1V/ref=asc_df_B0DHWX7B1V?mcid=957b328f5152385a9c53c588b91cfedc&tag=googleshoppin-22&linkCode=df0&hvadid=692617977540&hvpos=&hvnetw=g&hvrand=4516247229153781528&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9197183&hvtargid=pla-2421914324607&gad_source=1&th=1) |<img src="https://m.media-amazon.com/images/I/61uzx5fr1NL._AC_SX522_.jpg" width="300">|
+| [P-Touch Cube](https://www.amazon.sg/Brother-PT-P710BT-Bluetooth-Wireless-Technology/dp/B07Y99FBR4/ref=sr_1_1?sr=8-1) |<img src="https://m.media-amazon.com/images/I/51cPcx9OPxL._AC_SX679_.jpg" width="300">|
 
 ## QL-800 Label Printer
 |Model||
@@ -15,8 +15,8 @@
 # 3. Brother Labeling Tape  
 |#|Model| Details||||
 | :-------: | :------- | :------- | :------- | :------- | :------- |
-|1|TZE251 (24mm)|<ul><li>Black on White</li><li>Laminated surface wipes clean.</li><li>Resists water, grease, grime, fading and abrasion.</li></ul>|<img src="https://m.media-amazon.com/images/I/61sT5il1z1L._AC_SX522_.jpg" width="200">|![TZe251](https://static.wixstatic.com/media/0d7edc_61659f5e6e02470f8be83fb544afc5e6~mv2.png/v1/fill/w_322,h_168,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/barcode%2001.png)|[Link](https://www.amazon.sg/Brother-New-P-Touch-TZE251-Laminated/dp/B004YJLXLS/ref=sr_1_1?sr=8-1)|
-|2|TZE-651 (24mm)|<ul><li>Black on Yellow</li><li>Laminated surface wipes clean.</li><li>Resists water, grease, grime, fading and abrasion.</li><ul>|<img src="https://m.media-amazon.com/images/I/61kpxpCC5IL._AC_SX522_.jpg" width="200">|![Tze651](https://static.wixstatic.com/media/0d7edc_61659f5e6e02470f8be83fb544afc5e6~mv2.png/v1/fill/w_322,h_168,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/barcode%2001.png)|[Link](https://www.amazon.sg/Brother-TZE-651-Labelling-Black-Yellow/dp/B00RP0WX44/ref=sr_1_1?sr=8-1)|
+|1|TZe-251 (24mm)|<ul><li>Black on White</li><li>Laminated surface wipes clean.</li><li>Resists water, grease, grime, fading and abrasion.</li></ul>|<img src="https://m.media-amazon.com/images/I/61sT5il1z1L._AC_SX522_.jpg" width="200">|![TZe251](https://static.wixstatic.com/media/0d7edc_61659f5e6e02470f8be83fb544afc5e6~mv2.png/v1/fill/w_322,h_168,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/barcode%2001.png)|[Link](https://www.amazon.sg/Brother-New-P-Touch-TZE251-Laminated/dp/B004YJLXLS/ref=sr_1_1?sr=8-1)|
+|2|TZe-651 (24mm)|<ul><li>Black on Yellow</li><li>Laminated surface wipes clean.</li><li>Resists water, grease, grime, fading and abrasion.</li><ul>|<img src="https://m.media-amazon.com/images/I/61kpxpCC5IL._AC_SX522_.jpg" width="200">|![Tze651](https://static.wixstatic.com/media/0d7edc_61659f5e6e02470f8be83fb544afc5e6~mv2.png/v1/fill/w_322,h_168,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/barcode%2001.png)|[Link](https://www.amazon.sg/Brother-TZE-651-Labelling-Black-Yellow/dp/B00RP0WX44/ref=sr_1_1?sr=8-1)|
 |3|Brother DK-1201 (1-1/7" x 3-1/2")|- Paper|<img src="https://m.media-amazon.com/images/I/61-prnEVz3L._AC_SX522_.jpg" width="200">|![](https://static.wixstatic.com/media/0d7edc_c7f7269be61242d2a5d5a1a6309f4c23~mv2.png/v1/fill/w_328,h_120,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/barcode%2002.png)|[Link](https://www.amazon.sg/BETCKEY-Compatible-Brother-Removable-Printers/dp/B08Q7KD7QX/ref=sr_1_15?sr=8-15)|   
 
 # 4. Design  
