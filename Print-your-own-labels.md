@@ -15,8 +15,8 @@
 # Brother Labeling Tape  
 |#|Model| Details||
 | :-------: | :------- | :------- | :------- |
-|1|TZE251 (24mm)|-Black on White - Laminated surface wipes clean. - Resists water, grease, grime, fading and abrasion.|[Link](https://www.amazon.sg/Brother-New-P-Touch-TZE251-Laminated/dp/B004YJLXLS/ref=sr_1_1?sr=8-1)|
-|2|TZE-651 (24mm)|-Black on Yellow - Laminated surface wipes clean. - Resists water, grease, grime, fading and abrasion.|[Link](https://www.amazon.sg/Brother-TZE-651-Labelling-Black-Yellow/dp/B00RP0WX44/ref=sr_1_1?sr=8-1)|
+|1|TZE251 (24mm)|<ul><li>Black on White</li><li>Laminated surface wipes clean.</li><li>Resists water, grease, grime, fading and abrasion.</li></ul>|[Link](https://www.amazon.sg/Brother-New-P-Touch-TZE251-Laminated/dp/B004YJLXLS/ref=sr_1_1?sr=8-1)|
+|2|TZE-651 (24mm)|<ul><li>Black on Yellow</li><li>Laminated surface wipes clean.</li><li>Resists water, grease, grime, fading and abrasion.</li><ul>|[Link](https://www.amazon.sg/Brother-TZE-651-Labelling-Black-Yellow/dp/B00RP0WX44/ref=sr_1_1?sr=8-1)|
 |3|Brother DK-1201 (1-1/7" x 3-1/2")|- Paper|[Link](https://www.amazon.sg/BETCKEY-Compatible-Brother-Removable-Printers/dp/B08Q7KD7QX/ref=sr_1_15?sr=8-15)|   
 
 
