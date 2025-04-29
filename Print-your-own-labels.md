@@ -1,0 +1,11 @@
+# Printer
+## Brother PT-P300BTLT
+|Model||
+| :-------- | :------- |
+| [Peach Touch Cube](https://www.amazon.sg/Brother-PT-P300BTLT-Smartphones-0-14-0-5-Included/dp/B0DHWX7B1V/ref=asc_df_B0DHWX7B1V?mcid=957b328f5152385a9c53c588b91cfedc&tag=googleshoppin-22&linkCode=df0&hvadid=692617977540&hvpos=&hvnetw=g&hvrand=4516247229153781528&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9197183&hvtargid=pla-2421914324607&gad_source=1&th=1) |<img src="https://m.media-amazon.com/images/I/61uzx5fr1NL._AC_SX522_.jpg" width="300">|
+
+## QL-800 Label Printer
+|Model||
+| :-------- | :------- |
+|[QL-800](https://www.brother.com.sg/en/labellers/all-labellers/ql-800)|<img src="https://www.brother.com.sg/-/media/ap2/singapore/products/ql-800/ql_800.png?rev=65890622d18e43d197e51d1b5dbac73c" width="300">|
+
