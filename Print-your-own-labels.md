@@ -55,4 +55,9 @@ Ver. 5.2
 5.	The barcode is inserted in the layout window. Adjust the size and position with the mouse.
 6.	Click the Print button to print.
 
+# 6. Registering Barcode to storage box
 
+![records](https://static.wixstatic.com/media/0d7edc_d3b534eeb1084171b349edc7c4a333dd~mv2.png/v1/fill/w_289,h_626,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/detail.png)
+
+# 7. Labelling Storage Box
+![Boxes](https://static.wixstatic.com/media/0d7edc_c86a5603a86b436484c449618bfa98fe~mv2.jpeg/v1/fill/w_274,h_626,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/boxes.jpeg)
