@@ -13,10 +13,10 @@
 [P-touch editor](https://www.youtube.com/watch?v=sV7GOhm4Ftc)   
 
 # 3. Brother Labeling Tape  
-|#|Model| Details||||
+|#|Model|||Sample|Details|
 | :-------: | :------- | :------- | :------- | :------- | :------- |
-|1|TZe-251 (24mm)|<ul><li>Black on White</li><li>Laminated surface wipes clean.</li><li>Resists water, grease, grime, fading and abrasion.</li></ul>|<img src="https://m.media-amazon.com/images/I/61sT5il1z1L._AC_SX522_.jpg" width="200">|![TZe251](https://static.wixstatic.com/media/0d7edc_61659f5e6e02470f8be83fb544afc5e6~mv2.png/v1/fill/w_322,h_168,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/barcode%2001.png)|[Link](https://www.amazon.sg/Brother-New-P-Touch-TZE251-Laminated/dp/B004YJLXLS/ref=sr_1_1?sr=8-1)|
-|2|TZe-651 (24mm)|<ul><li>Black on Yellow</li><li>Laminated surface wipes clean.</li><li>Resists water, grease, grime, fading and abrasion.</li><ul>|<img src="https://m.media-amazon.com/images/I/61kpxpCC5IL._AC_SX522_.jpg" width="200">|![Tze651](https://static.wixstatic.com/media/0d7edc_61659f5e6e02470f8be83fb544afc5e6~mv2.png/v1/fill/w_322,h_168,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/barcode%2001.png)|[Link](https://www.amazon.sg/Brother-TZE-651-Labelling-Black-Yellow/dp/B00RP0WX44/ref=sr_1_1?sr=8-1)|
+|1|TZe-251 (24mm)|<ul><li>Black on White</li><li>Laminated surface wipes clean.</li><li>Resists water, grease, grime, fading and abrasion.</li></ul>|<img src="https://m.media-amazon.com/images/I/61sT5il1z1L._AC_SX522_.jpg" width="200">|![TZe251](https://static.wixstatic.com/media/0d7edc_9748bd43b56b4951a55cf536d6078529~mv2.jpg/v1/fill/w_318,h_94,al_c,lg_1,q_80,enc_avif,quality_auto/barcode%20B.jpg)|[Link](https://www.amazon.sg/Brother-New-P-Touch-TZE251-Laminated/dp/B004YJLXLS/ref=sr_1_1?sr=8-1)|
+|2|TZe-651 (24mm)|<ul><li>Black on Yellow</li><li>Laminated surface wipes clean.</li><li>Resists water, grease, grime, fading and abrasion.</li><ul>|<img src="https://m.media-amazon.com/images/I/61kpxpCC5IL._AC_SX522_.jpg" width="200">|![Tze651](https://static.wixstatic.com/media/0d7edc_a219b2f2cc8c49089bf28092b555acc6~mv2.jpg/v1/fill/w_318,h_94,al_c,lg_1,q_80,enc_avif,quality_auto/barcode%20A.jpg)|[Link](https://www.amazon.sg/Brother-TZE-651-Labelling-Black-Yellow/dp/B00RP0WX44/ref=sr_1_1?sr=8-1)|
 |3|Brother DK-1201 (1-1/7" x 3-1/2")|- Paper|<img src="https://m.media-amazon.com/images/I/61-prnEVz3L._AC_SX522_.jpg" width="200">|![](https://static.wixstatic.com/media/0d7edc_c7f7269be61242d2a5d5a1a6309f4c23~mv2.png/v1/fill/w_328,h_120,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/barcode%2002.png)|[Link](https://www.amazon.sg/BETCKEY-Compatible-Brother-Removable-Printers/dp/B08Q7KD7QX/ref=sr_1_15?sr=8-15)|   
 
 # 4. Design  
