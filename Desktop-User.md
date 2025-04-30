@@ -1,6 +1,6 @@
 # Desktop user
 
-You can launch the Housekeeper Bee Web App from any desktop web browsers. After setup the Web App on the Raspberry Pi 5, use the Linux command to get the Wi-Fi interface ip address - "ip addr show wlan0".  
+You can launch the Housekeeper Bee Web App from any desktop web browsers. After setup the Web App on a Raspberry Pi 5, use the Linux command to get the Wi-Fi interface ip address - "ip addr show wlan0".  
 
 ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_YWpI0xnbSUFdayA9udUBD7iJsZGvJhWOxxOYHNXVYXr3WGclpEKqRPv1h5-fAssAKorHTbglkTmKxFW7DV7FmQd20lgnGJ46aI17hYcPdsavcroCsliXbggRqF024-CtqMTD2cpFIgU/s1600/Screenshot_2020-08-26_20-23-54.png)
 
