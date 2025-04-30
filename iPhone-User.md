@@ -5,7 +5,7 @@ If you want to use the iPhone camera, scan barcode and scan NFC functions, you s
 ### 1.Assumption
 You already installed the Web App on a Raspberry Pi 5 and other devices connected on the same Wi-Fi network.   
 Use Linux command - "ip addr show wlan0" to the get the Web App server ip address:   
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_YWpI0xnbSUFdayA9udUBD7iJsZGvJhWOxxOYHNXVYXr3WGclpEKqRPv1h5-fAssAKorHTbglkTmKxFW7DV7FmQd20lgnGJ46aI17hYcPdsavcroCsliXbggRqF024-CtqMTD2cpFIgU/s400-rw/Screenshot_2020-08-26_20-23-54.png)  
+![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_YWpI0xnbSUFdayA9udUBD7iJsZGvJhWOxxOYHNXVYXr3WGclpEKqRPv1h5-fAssAKorHTbglkTmKxFW7DV7FmQd20lgnGJ46aI17hYcPdsavcroCsliXbggRqF024-CtqMTD2cpFIgU/s1600/Screenshot_2020-08-26_20-23-54.png)  
 
  
 ### 2. Setup iOS APP
