@@ -1,6 +1,6 @@
 # Android Phone User
 
-The Housekeeper Bee Web App only allow running on Desktop web browser. The mobility functions only can be unlocked through the iPhone App, Housekeeper Bee Mobile. If you want to launch the Housekeeper Bee Web App in Android based mobile devices. You should enable the "**Desktop Site**" option in Android mobile web browser as below:    
+The Housekeeper Bee Web App only allow running on Desktop web browser. The mobility functions only can be unlocked through the iPhone App, Housekeeper Bee Mobile. If you want to launch the Housekeeper Bee Web App from an Android based mobile devices. You should enable the "**Desktop Site**" option in Android mobile web browser as below:    
 
 ### 1. Assumption
 
